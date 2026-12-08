@@ -1,0 +1,30 @@
+# CODEOWNERS
+# These users/groups will be requested for review when someone opens a pull request
+# matching the patterns below.
+
+# Global owners
+* @RasimAghayev
+
+# Documentation
+/docs/ @RasimAghayev
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+SECURITY.md @RasimAghayev
+SUPPORT.md @RasimAghayev
+ACCESSIBILITY.md @RasimAghayev
+LICENSE @RasimAghayev
+
+# Configuration
+/.github/ @RasimAghayev
+/.gitlab-ci.yml @RasimAghayev
+/.gitignore @RasimAghayev
+
+# API Application
+/api/ @RasimAghayev
+
+# Scripts and automation
+/scripts/ @RasimAghayev
+
+# CI/CD workflows
+/.github/workflows/ @RasimAghayev
