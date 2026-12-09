@@ -36,3 +36,11 @@ Homestead.yaml
 Homestead.json
 /.vagrant
 .phpunit.result.cache
+
+# Repo standards: secrets and IDE artifacts (CLAUDE.md)
+.env.*
+!.env.example
+*.pem
+id_rsa*
+id_ed25519*
+

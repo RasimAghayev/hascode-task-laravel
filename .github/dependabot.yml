@@ -1,4 +1,4 @@
-version: 2
+﻿version: 2
 updates:
   - package-ecosystem: "composer"
     directory: "/api"
@@ -6,6 +6,7 @@ updates:
       interval: "weekly"
       day: "monday"
       time: "06:00"
+    target-branch: "preview"
     open-pull-requests-limit: 10
     labels:
       - "dependencies"
@@ -20,6 +21,7 @@ updates:
       interval: "weekly"
       day: "monday"
       time: "06:00"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
@@ -34,6 +36,7 @@ updates:
       interval: "weekly"
       day: "monday"
       time: "06:00"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
@@ -47,9 +50,11 @@ updates:
       interval: "weekly"
       day: "monday"
       time: "06:00"
+    target-branch: "preview"
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
       - "github-actions"
     commit-message:
       prefix: "ci(deps)"
+
